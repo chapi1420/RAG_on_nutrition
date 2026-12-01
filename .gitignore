@@ -1,2 +1,6 @@
 nutrenv
 notebooks/human-nutrition-text.pdf
+*.pdf
+.ipynb_checkpoints/
+__pycache__/
+.env
